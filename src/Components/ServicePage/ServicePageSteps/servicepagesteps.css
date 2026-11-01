@@ -1,0 +1,7 @@
+.service-page-steps{
+    margin: 26px 0;
+    /* background-color: var(--color-bg-card); */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 24px;
+}

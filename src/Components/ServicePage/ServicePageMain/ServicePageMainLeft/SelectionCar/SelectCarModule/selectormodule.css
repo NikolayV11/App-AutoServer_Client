@@ -1,0 +1,19 @@
+.select-car-module{
+    width: clamp(300px, 89vw, 330px);
+    height: 69px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.select-car-module label{
+    color: var(--color-text-h);
+}
+
+.select-car-module select{
+  height: 46px;
+  text-align: center;
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-text-all);
+  color: var(--color-text-all);
+}

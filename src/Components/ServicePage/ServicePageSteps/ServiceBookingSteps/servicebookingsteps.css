@@ -1,0 +1,39 @@
+.service-booking-steps{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 282px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--color-text-all);
+}
+
+.service-booking-steps_number{
+    display: inline-flex;
+    width: 36px;
+    height: 36px;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid var(--color-text-all);
+    color: var(--color-text-all);
+    font-size: 16px;
+}
+
+.active_steps{
+    background-color: var(--color-bg-yellow);
+    color: black;
+    border: none !important;
+}
+
+.service-booking-steps_main{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.service-booking-steps_main-title{
+    color: var(--color-text-h);
+}
+
+.service-booking-steps_main-description{
+    color: var(--color-text-all);
+}

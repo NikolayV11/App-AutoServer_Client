@@ -1,0 +1,27 @@
+.service-time-selection{
+    background-color: var(--color-bg-card);
+    padding: 28px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.service-time-selection_main{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.service-time-selection_main p{
+    color: var(--color-text-h);
+    font-size: 18px;
+}
+
+.service-time-selection_main-button{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}

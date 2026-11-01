@@ -1,0 +1,33 @@
+.input-textarea-form{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.input-textarea-form label{
+    color: var(--color-text-h);
+    font-size: 18px;
+}
+
+.input-textarea-form_input{
+    background-color: var(--color-bg-card);
+    padding: 8px;
+    resize: none;
+    caret-color: aquamarine;
+    color: var(--color-text-h);
+    font-size: 16px;
+    line-height: 156%;
+    border-radius: 4px;
+    border: 2px solid var(--color-text-all);
+    outline: none;
+}
+
+.input-textarea-form_input:focus-visible{
+    outline: none;
+    border: 2px solid var(--color-text-h);
+}
+
+.input-textarea-form_input::placeholder{
+    font-size: 16px;
+    color: aquamarine;
+}

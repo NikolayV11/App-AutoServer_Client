@@ -1,0 +1,14 @@
+.footer-right-column{
+    display: flex;flex-direction: column;
+    gap: 14px;
+}
+
+.footer-right-column_title{
+    color: var(--color-text-h);
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.footer-right-column_link{
+    list-style-type: none;
+}

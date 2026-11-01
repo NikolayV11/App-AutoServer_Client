@@ -1,0 +1,25 @@
+.footer-block{
+    padding-top: 16px;
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid var(--color-text-all);
+}
+
+.footer-block_left{}
+
+.footer-block_right{}
+
+
+@media (max-width: 750px){
+    .footer-block{
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        margin-bottom: 12px;
+    }
+
+    .footer-block_right > .footer-right{
+        display: flex;
+        flex-direction: column;
+    }
+} 

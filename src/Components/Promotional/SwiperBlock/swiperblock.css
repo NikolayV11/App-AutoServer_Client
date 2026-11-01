@@ -1,0 +1,22 @@
+.swiper-slider-content {
+    width: clamp(270px, 55vw, 660px);
+    max-width: 660px; 
+    
+    /* Адаптивная высота: на мобилках 350px, на ПК плавно растет до 520px */
+    height: clamp(320px, 45vh, 520px); 
+    
+    margin: 0 auto; /* Центрируем сам блок слайдера, если экран промежуточный */
+}
+
+.swiper-slider-content .swiper,
+.swiper-slider-content .swiper-slide {
+    width: 100%;
+    height: 100%;
+}
+
+.swiper-slider-content img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 16px;
+}

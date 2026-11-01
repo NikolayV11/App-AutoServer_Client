@@ -1,0 +1,22 @@
+.select-card-header{
+    height: 32px;
+    width:fit-content;
+
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.select-card-header-number{
+    height: 32px;
+    width: 32px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color:  var(--color-bg-yellow);
+}
+
+.select-card-header-title{
+    color: var(--color-text-h);
+    font-size: 18px;
+}

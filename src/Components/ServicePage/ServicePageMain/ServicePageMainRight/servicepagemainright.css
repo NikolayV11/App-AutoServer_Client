@@ -1,0 +1,21 @@
+.service-page-main-right{
+   flex-grow: 1;
+   flex-shrink: 0;
+   flex-basis: 320px;
+   min-width: 320px;
+   max-width: 420px;
+   position: sticky;
+   z-index: 100;
+   top: 90px; 
+   right: 0;
+   height: fit-content;
+   display: flex;
+   flex-direction: column;
+   gap: 24px;
+}
+
+@media (max-width: 911px) {
+   .service-page-main-right{
+      max-width: 748px;
+   }
+}

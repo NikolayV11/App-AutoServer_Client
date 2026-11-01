@@ -1,0 +1,28 @@
+.plug-content{
+    height:65vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+}
+
+.plug-content svg{
+    color: var(--color-bg-yellow);
+    font-size: 46px;
+}
+
+.plug-content p{
+    color: var(--color-text-h);
+    font-size: 24px;
+    text-align: center;
+}
+
+.plug-content a{
+    color: rgb(62, 62, 219);
+    padding: 12px;
+    &:hover{
+        color: aqua;
+        text-decoration: underline;
+    }
+}

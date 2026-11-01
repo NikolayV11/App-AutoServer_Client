@@ -1,0 +1,47 @@
+.footer-brand{
+    max-width: 340px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.footer-brand_top{
+    max-width: 172px;
+}
+
+.footer-brand_top-link{
+    height: 40px;
+
+    display: inline-flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;}
+
+.footer-brand_top-link-logo{
+    width: 44px;
+    height: 44px;
+    display: inline-flex;
+    justify-content: center;
+    background-color: var(--color-bg-yellow);
+}
+
+.footer-brand_top-link-logo img{
+    width: 22px;
+}
+
+.footer-brand_top-link p{
+    color: var(--color-text-h);
+    font-size: 16px;
+}
+
+.footer-brand_info{}
+
+.footer-brand_info p{
+    color: var(--color-text-all);
+    font-size: 16px;
+}
+
+.footer-brand_bottom{}

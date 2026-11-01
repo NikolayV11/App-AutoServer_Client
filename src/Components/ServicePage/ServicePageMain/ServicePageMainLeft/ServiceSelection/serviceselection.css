@@ -1,0 +1,24 @@
+.service-selection{
+    padding: 28px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    background-color: var(--color-bg-card);
+}
+
+.service-selection-block{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px 16px;
+}
+
+.service-selection-block_button{
+    width: 220px;
+    height: 46px;
+
+    padding: 0 14px;
+}

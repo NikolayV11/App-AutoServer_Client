@@ -1,0 +1,149 @@
+/* ==================== ОСНОВНОЙ КОНТЕЙНЕР ==================== */
+.info-card {
+    /* На смартфонах занимает всю ширину, на ПК ограничивается вашим размером */
+    width: 100%;
+    max-width: 536px; 
+    
+    /* Убираем жесткий height: 448px, чтобы длинный текст на мобилках не вываливался наружу */
+    min-height: 448px; 
+    height: auto;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 24px;
+    margin: 0 auto;
+}
+
+/* ==================== ЗАГОЛОВОК ==================== */
+.info-card_title {
+    color: var(--color-text-h);
+    /* Адаптивный шрифт: от 32px на мобилках до 54px на компьютерах */
+    font-size: clamp(32px, 4.5vw, 54px); 
+    letter-spacing: -1px;
+    
+    /* Изменено с 67% на более комфортный интервал (строки не будут налезать друг на друга) */
+    line-height: 1.1; 
+    text-align: left;
+}
+
+/* ==================== ПЛАШКА С ДАТОЙ ==================== */
+.info-card_date {
+    display: flex;
+    align-items: center;
+    background-color: var(--color-bg-additional);
+    
+    /* Позволяем паддингам самим формировать высоту, чтобы текст не зажимался */
+    height: auto;
+    min-height: 30px;
+    width: fit-content;
+    padding: 6px 14px;
+    gap: 8px;
+    border-radius: 4px; /* Легкое скругление плашки */
+}
+
+.info-card_date svg {
+    fill: var(--color-bg-yellow);
+    flex-shrink: 0; /* Иконка не сожмется при переносе текста */
+}
+
+.info-card_date p {
+    color: var(--color-text-all);
+    font-size: 11px;
+    letter-spacing: 0.5px;
+}
+
+/* ==================== ОПИСАНИЕ ==================== */
+.info-card_description {
+    color: var(--color-text-all);
+    /* Адаптивный шрифт для текста: от 15px до 17px */
+    font-size: clamp(15px, 1.5vw, 17px);
+    line-height: 150%;
+    margin: 0; /* Убрали отрицательные маргины, ломающие поток на мобильных */
+}
+
+/* ==================== БЛОК КНОПОК И ТЕЛЕФОНА ==================== */
+.info-card_service {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    width: 100%; /* Растягиваем контейнер */
+    flex-wrap: wrap; /* Если на мобилке кнопка и телефон не влезут в ряд — телефон перенесется вниз */
+}
+
+.info-card_service a {
+    /* Центрируем содержимое (текст и иконку) внутри ссылок */
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    
+    height: 50px;
+    padding: 16px 24px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 6px; /* Округление кнопок */
+    transition: all 0.2s ease-in-out;
+    
+    /* На мобилках кнопки растянутся во всю ширину, на ПК встанут по контенту */
+    flex: 1 1 auto; 
+    min-width: 240px; 
+}
+
+.info-card_service a:first-child {
+    background-color: var(--color-bg-yellow);
+    color: var(--color-bg-additional);
+}
+
+.info-card_service a:first-child:hover {
+    filter: brightness(1.1); /* Легкий отсвет при наведении */
+    transform: translateY(-2px);
+}
+
+.info-card_service a:last-child {
+    gap: 8px;
+    color: var(--color-text-h);
+    border: 1px solid var(--color-text-all);
+}
+
+.info-card_service a:last-child:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+    transform: translateY(-2px);
+}
+
+.info-card_service a:last-child svg {
+    fill: var(--color-bg-yellow);
+    font-size: 20px; /* Размер иконки телефона */
+}
+
+/* ==================== БЛОК РЕЙТИНГА / СТАТИСТИКИ ==================== */
+.info-card_rating {
+    border-top: 1px solid var(--color-text-all);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-top: 24px;
+    gap: 16px;
+    flex-wrap: wrap; /* Чтобы колонки не слипались на узких экранах */
+}
+
+.info-card_rating-work {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    /* На мобилках каждая колонка займет чуть меньше половины экрана, встанут сеткой 2х1 */
+    flex: 1 1 120px; 
+}
+
+.info-card_rating-work p:first-child {
+    color: var(--color-text-h);
+    /* Адаптивные цифры: от 20px на мобилках до 28px на ПК */
+    font-size: clamp(20px, 2.5vw, 28px);
+    font-weight: 800;
+}
+
+.info-card_rating-work p:last-child {
+    color: var(--color-text-all);
+    font-size: 13px; /* Сделали подписи чуть компактнее для мобильных */
+}

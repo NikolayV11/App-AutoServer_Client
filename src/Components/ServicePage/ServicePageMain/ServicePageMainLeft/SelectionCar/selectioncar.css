@@ -1,0 +1,12 @@
+.selection-car-block{
+    background-color: var(--color-bg-card);
+    padding: 28px;
+}
+
+.selection-car-block_main{
+    margin-top: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+}

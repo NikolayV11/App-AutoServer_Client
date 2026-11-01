@@ -1,0 +1,14 @@
+.social-link{
+    width: 38px;
+    height: 38px;
+
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid var(--color-border);
+    border-radius: 3px;
+}
+
+.social-link_svg{
+    fill: var(--color-text-all);
+}

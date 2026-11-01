@@ -1,0 +1,15 @@
+.service-page-header{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.service-page-header_title{
+    color: var(--color-text-h);
+    font-weight: bold;
+    font-size: 26px;
+}
+
+.service-page-header_description{
+    color: var(--color-text-all);
+}

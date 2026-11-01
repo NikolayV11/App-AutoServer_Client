@@ -1,0 +1,13 @@
+.button-component{
+    height: 25px;
+    cursor: pointer;
+    background-color: #fff;
+    border: 1px solid var(--color-text-all);
+    border-radius: 3px;
+    font-weight: bold;
+    color: var(--color-text-all);
+    &:hover{
+        background-color: #8b8585;
+        color: var(--color-text-h);
+    }
+}

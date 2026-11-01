@@ -1,0 +1,10 @@
+.service-page-main-left{
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 400px;
+    min-width: 275px;
+    max-width: 748px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}

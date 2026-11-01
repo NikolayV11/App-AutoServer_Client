@@ -1,0 +1,37 @@
+.side-panel{
+    position:fixed;
+    height: fit-content;
+    top: 108px;
+    left: 25px;
+    width: 25px;
+    z-index: 100;
+
+    /* Скрывает всё, что выходит за пределы текущей ширины */
+    overflow: hidden; 
+    
+    /* Делает раскрытие и скрытие плавным (0.3 секунды) */
+    transition: width 0.3s ease-in-out; 
+    
+    /* Предотвращает перенос текста на новую строку во время анимации */
+    white-space: nowrap;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.side-panel.open-panel{
+    width: 250px;
+}
+
+.side-panel a {
+    margin-left: 5px;
+}
+.side-panel button{
+    width: 25px;
+    height: 25px;
+    color: var(--color-bg-yellow);
+    font-size: 22px;
+    background-color: initial;
+    border: none;
+    cursor: pointer;
+}

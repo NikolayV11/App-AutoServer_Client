@@ -1,0 +1,60 @@
+.calendar-field-container{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    height: 86px;
+    /* width: fit-content; */
+    
+}
+
+.calendar-field-label{
+    color: var(--color-text-h);
+    font-size: 16px;
+}
+
+.custom-calendar-input{
+    display: flex;
+    /* width: clamp(300px, 87vw, 692px); */
+    width: 100%;
+    align-items: center;
+    height: 46px;
+    gap: 14px;
+    background-color: var(--color-bg);
+}
+
+.custom-calendar-input svg{
+    color: var(--color-bg-yellow);
+    font-size: 20px;
+    width: 20px;
+}
+
+.custom-calendar-input span{
+    color: var(--color-text-h);
+    font-size: 14px;
+}
+
+.react-datepicker__header h2, .react-datepicker__day-names{
+    font-size: 16px;
+}
+
+.react-datepicker__day{
+    color: yellowgreen !important;
+    font-size: 16px;
+    &:hover{
+        background-color: #230c88 !important;
+    }
+}
+
+/* Перекрашиваем текст заблокированных дней (выходных и праздников) в красный */
+.react-datepicker__day--disabled {
+    color: #ef4444 !important; /* Насыщенный красный цвет */
+    background-color: #fef2f2 !important; /*Нежно-розовый фон для наглядности (опционально) */
+    
+    cursor: not-allowed; /* Курсор запрета при наведении */
+}
+
+/* Стили при наведении на заблокированный день */
+.react-datepicker__day--disabled:hover {
+    background-color: #fef2f2 !important;
+    border-radius: 0; 
+}

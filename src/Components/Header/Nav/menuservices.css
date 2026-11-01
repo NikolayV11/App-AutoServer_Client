@@ -1,0 +1,21 @@
+.menu_services{
+    width: clamp(250px, 78vw, 389px);
+    color: var(--color-text-all);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu_services a {
+    display: inline-flex;
+    height: 100%;
+    align-items: center;
+    color: var(--color-text-all);
+    padding: 0 4px;
+}
+
+.menu_services a:hover {
+    color: var(--color-text-h);
+    background-color: rgba(0, 0, 0, 0);
+}

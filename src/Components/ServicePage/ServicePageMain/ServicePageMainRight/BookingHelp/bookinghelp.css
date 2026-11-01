@@ -1,0 +1,25 @@
+.booking-help{
+    padding: 24px;
+    background-color: var(--color-bg-card);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.booking-help p{
+    color: var(--color-text-h);
+    font-size: 18px;
+}
+
+.booking-help a{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--color-text-all);
+    font-size: 24px;
+    width: fit-content;
+    & > svg{
+     color: var(--color-bg-yellow);
+     /* font-size: 16px; */
+    } 
+}
