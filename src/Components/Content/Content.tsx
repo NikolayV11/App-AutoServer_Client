@@ -16,7 +16,7 @@ export default function Content(){
                         <Route path="/" element={<Home/>}/>,
                         <Route path="/auth" element={<Auth/>}/>,
                         <Route path="/service" element={<Service/>}/>,
-                        <Route element={ProtectedRoute("/auth")}>
+                        <Route element={<ProtectedRoute to="/auth"/>}>
                             <Route path="/profile/*" element={<Profile />} />
                         </Route>
                         <Route path="*" element={<Plug/>}/>

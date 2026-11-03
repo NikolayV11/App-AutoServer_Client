@@ -7,7 +7,7 @@ export const loadingClientProfile = createAsyncThunk(
     "user/clientProfile",
     async(value: string, thunkAPI)=>{
         try{
-            const {data, request} = await axios.get<ClientProfile>(`${apiUrl}/api/client?id=${value}1`,
+            const {data, request} = await axios.get<ClientProfile>(`${apiUrl}/api/client?id=${value}`,
                 {withCredentials : true}
             );
             console.log('value :>> ', value);
@@ -45,6 +45,9 @@ export const clientSlice = createSlice({
         .addCase(loadingClientProfile.rejected,(_, action)=>{
             console.error(action.error)
             return initialState;
+        })
+        .addCase(logout.fulfilled, ()=>{
+            return initialState
         })
     }
 })

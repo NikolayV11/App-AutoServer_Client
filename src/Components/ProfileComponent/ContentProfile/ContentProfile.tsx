@@ -6,7 +6,7 @@ export default function ContentProfile(){
     return(
         <div className="content-profile">
             <Routes>
-               <Route path="user" element={<ClientContent/>} />
+               <Route path="/" element={<ClientContent/>} />
             </Routes>
         </div>
     )

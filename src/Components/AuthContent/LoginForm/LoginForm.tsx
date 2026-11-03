@@ -6,12 +6,10 @@ import { useState } from "react";
 import type { UserLog } from "../../../DataType";
 import { userLogin } from "../../../redux/Profile/userLog";
 import { useDispatch } from "react-redux";
-import type { AppDispatch, RootState } from "../../../redux/store";
-import { useAppSelector } from "../../../redux/hooksRedux";
+import type { AppDispatch } from "../../../redux/store";
 
 
 export default function LoginForm({setAuth}:LoginType){
-    const user = useAppSelector((state: RootState) => state.user);
     const dispatch = useDispatch<AppDispatch>(); 
     const [Login, SetLogin] = useState<string>("");
     const [Password, SetPassword] = useState<string>("");
@@ -24,13 +22,6 @@ export default function LoginForm({setAuth}:LoginType){
     return(
         
         <div className="auth-form">
-            <div style={{color : "#fff"}}>
-                <p>{user.Id}</p>
-                <p>{user.FirstName}</p>
-                <p>{user.LastName}</p>
-                <p>{user.Email}</p>
-                <p>{user.Role}</p>
-            </div>
             <div className="auth-form_header-title">
                 <p>Вход в профиль</p>
             </div>

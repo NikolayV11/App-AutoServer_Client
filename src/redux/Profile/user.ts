@@ -8,7 +8,7 @@ import { loadingClientProfile } from "./client";
 export const logout = createAsyncThunk(
     "user/logout",
     async () => {
-        const { data } = await axios.post<StatusCode>(`${apiUrl}/api/user/logout`);
+        const { data } = await axios.post<StatusCode>(`${apiUrl}/api/user/logout`, {}, {withCredentials: true});
         return data;
     }
 );
@@ -25,11 +25,7 @@ export const authProfileInfo = createAsyncThunk<User, void, { rejectValue: strin
             });
             thunkAPI.dispatch(loadingClientProfile(data.Id));
             return data; // Возвращаем полученного User
-        } catch (error) {
-            // Если куки нет или она просрочена (бэкенд вернул 401)
-            // Принудительно разлогиниваем пользователя на фронтенде
-            thunkAPI.dispatch(logout());
-            
+        } catch (error) {     
             if (axios.isAxiosError(error)) {
                 return thunkAPI.rejectWithValue(error.response?.data?.message || error.message);
             }
@@ -62,6 +58,9 @@ export const userSlice = createSlice({
                 state.Email = payload.Email;
                 state.Role = payload.Role;
             })
+            .addCase(userLogin.rejected,()=>{
+                return initialState;
+            })
             // Получение/Восстановление профиля по куке при обновлении страницы (F5)
             .addCase(authProfileInfo.fulfilled, (state,{ payload }: PayloadAction<User>) => {
                 state.Id = payload.Id;
@@ -75,7 +74,8 @@ export const userSlice = createSlice({
                 return initialState; 
             })
             // При успешном логауте зачищаем стейт
-            .addCase(logout.fulfilled, () => {
+            .addCase(logout.fulfilled, (_, action) => {
+                console.log(action.payload.message)
                 return initialState; 
             });
     }
