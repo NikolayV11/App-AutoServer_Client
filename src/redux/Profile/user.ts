@@ -39,7 +39,7 @@ const initialState: User = {
     FirstName: "",
     LastName: "",
     Email: "",
-    Role: UserRole.Client
+    Role: "" as unknown as UserRole
 };
 
 export const userSlice = createSlice({

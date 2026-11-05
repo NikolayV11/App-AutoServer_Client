@@ -1,7 +1,7 @@
 enum UserRole{
-    Admin,
-    Client,
-    Employee
+    Admin = 0,
+    Client = 1,
+    Employee = 2
 }
 const roleTranslations: Record<UserRole, string> = {
     [UserRole.Admin]: "Администратор",
