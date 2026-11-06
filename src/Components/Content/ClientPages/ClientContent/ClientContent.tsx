@@ -1,4 +1,4 @@
-import { useAppSelector } from "../../../redux/hooksRedux";
+import { useAppSelector } from "../../../../redux/hooksRedux";
 
 export default function ClientContent(){
     return(
@@ -6,6 +6,7 @@ export default function ClientContent(){
             <div className="client-content_footer">
 
             </div>
+            <p> Тут запись и гараж </p>
         </div>
     )
 }
