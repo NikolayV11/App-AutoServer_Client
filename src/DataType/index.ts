@@ -8,3 +8,4 @@ export * from "./typelinkcolumn";
 export * from "./typerecordingsteps"
 export * from "./Profile"
 export * from "./status"
+export * from "./message"
