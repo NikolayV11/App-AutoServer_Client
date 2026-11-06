@@ -80,7 +80,7 @@ a{
 }
 
 #root{
-
+background-color:var(--color-bg) ;
 }
 
 .content-block{
@@ -105,12 +105,12 @@ a{
 }
 
 .content{
-    padding-top: 20px;
-    background-color: var(--color-bg);
+    /* padding-top: 20px; */
+    /* background-color: var(--color-bg); */
     padding-bottom: 16px;
 }
 
 .footer{
-    background-color: var(--color-bg);
+    /* background-color: var(--color-bg); */
     padding-bottom: 26px;
 }

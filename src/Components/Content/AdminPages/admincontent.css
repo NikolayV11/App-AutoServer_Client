@@ -1,0 +1,13 @@
+.admin-content{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.admin-content .content{
+    padding: 0;
+}
+.admin-content_main{
+    padding: 15px;
+    background-color: var(--color-bg-card);
+}
