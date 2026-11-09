@@ -1,0 +1,18 @@
+.block-car_add{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.block-car_add-form{
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.block-car_add-form button{
+    margin-top: 26px;
+}

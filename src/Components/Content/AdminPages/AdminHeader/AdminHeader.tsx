@@ -5,6 +5,7 @@ export default function AdminHeader(){
         <div className="admin-header">
             <NavLink to="/profile/admin" end>Home</NavLink>
             <NavLink to="/profile/admin/users">Users</NavLink>
+            <NavLink to="/profile/admin/cars">Cars</NavLink>
         </div>
     )
 }

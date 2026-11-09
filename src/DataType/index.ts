@@ -9,3 +9,4 @@ export * from "./typerecordingsteps"
 export * from "./Profile"
 export * from "./status"
 export * from "./message"
+export * from './typeOption'

@@ -1,0 +1,22 @@
+.update-car{}
+
+.update-car_form{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.update-car_form-data{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.update-car_form button{
+    width: 270px;
+    height: 47px;
+    border-radius: 4px;
+    background-color: var(--color-bg-card);
+    color: var(--color-text-h);
+}

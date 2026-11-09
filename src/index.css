@@ -114,3 +114,23 @@ background-color:var(--color-bg) ;
     /* background-color: var(--color-bg); */
     padding-bottom: 26px;
 }
+
+.page_profile-main{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+}
+
+.info_message-error, .info_message-saved{
+    font-size: 18px;
+    text-align: center;
+}
+
+.info_message-error{
+    color: red;
+}
+
+.info_message-saved{
+    color: rgb(12, 235, 31);
+}

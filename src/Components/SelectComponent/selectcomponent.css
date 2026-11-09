@@ -1,0 +1,17 @@
+.select-component{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.select-component label{
+    color: var(--color-text-h);
+}
+
+.select-component select{
+    width: 250px;
+    padding: 10px 5px;
+    background-color: var(--color-bg-card);
+    border-radius: 4px;
+    color: var(--color-text-h);
+}
