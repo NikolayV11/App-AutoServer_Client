@@ -1,10 +1,12 @@
 .side-panel{
     position:fixed;
     height: fit-content;
-    top: 108px;
+    top: 88px;
     left: 25px;
     width: 25px;
     z-index: 100;
+
+    background-color: var(--color-bg-card);
 
     /* Скрывает всё, что выходит за пределы текущей ширины */
     overflow: hidden; 
@@ -30,7 +32,7 @@
     width: 25px;
     height: 25px;
     color: var(--color-bg-yellow);
-    font-size: 22px;
+    font-size: 16px;
     background-color: initial;
     border: none;
     cursor: pointer;
